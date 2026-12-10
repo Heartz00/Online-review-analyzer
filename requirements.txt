@@ -1,4 +1,4 @@
-Pillow==9.3.0
+Pillow==13.0.0
 streamlit==1.15.0
 vaderSentiment==3.3.2
 nltk==3.7
