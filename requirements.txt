@@ -1,7 +1,7 @@
 Pillow==9.3.0
 streamlit==1.15.0
 vaderSentiment==3.3.2
-nltk==3.7
+nltk==3.10.4
 dill==0.3.6
 scipy==1.7.3
 scikit-learn==1.1.3
